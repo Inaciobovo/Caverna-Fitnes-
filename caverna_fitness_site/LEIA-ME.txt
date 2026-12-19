@@ -1,0 +1,17 @@
+CAVERNA FITNESS — SITE INSTITUCIONAL
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta caverna_fitness_site.
+3. Abra index.html no navegador.
+
+Para publicar:
+Envie index.html e a pasta assets inteira para sua hospedagem.
+
+Conteúdo utilizado a partir das imagens enviadas:
+- Nome: Caverna Fitness
+- Instagram: @cavernafitnessbr
+- Endereço informado no perfil: Rua Mário dos Santos Bernardo, 767
+- Link de informações/localização: https://share.google/XCLHaGhNa2dMb93fl
+
+Telefone/WhatsApp, cidade/UF, horários e preços não foram informados no material; por isso o site direciona aos canais oficiais e recomenda confirmar esses dados antes da publicação.

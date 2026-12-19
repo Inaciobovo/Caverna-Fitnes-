@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090a0b">
+<meta name="description" content="Caverna Fitness — sua evolução começa aqui. Conheça nossa estrutura, equipamentos e planos. Rua Mário dos Santos Bernardo, 767.">
+<title>Caverna Fitness | Sua evolução começa aqui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090a0b;--panel:#121416;--panel2:#1a1d1f;--yellow:#f3d21a;--gold:#ffb900;--white:#f7f7f4;--muted:#a6aaad;--line:#292d30}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+.top{background:#050606;border-bottom:1px solid #25282a;color:#c0c3c5;font-size:12px}.top .wrap{padding:10px 0;display:flex;justify-content:space-between;gap:16px}.top b{color:var(--yellow)}
+header{position:sticky;top:0;z-index:20;background:#090a0bea;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font:900 24px "Barlow Condensed";letter-spacing:1px}.brand img{width:54px;height:54px;object-fit:cover;border-radius:50%;border:2px solid var(--yellow)}.brand span em{font-style:normal;color:var(--yellow)}.links{display:flex;gap:26px;color:#c4c7c9;font-size:13px;font-weight:700}.links a:hover{color:var(--yellow)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;background:var(--yellow);color:#090a0b;border-radius:4px;font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.5px;transition:.2s}.btn:hover{transform:translateY(-2px);background:#ffe74c}.btn.outline{background:transparent;border:1px solid #62676a;color:#fff}.btn.outline:hover{border-color:var(--yellow);color:var(--yellow)}.menu{display:none;background:none;border:0;color:#fff;font-size:26px}
+.hero{position:relative;overflow:hidden;padding:82px 0 86px;background:radial-gradient(ellipse at 80% 30%,#5c4e0e40,transparent 36%),linear-gradient(110deg,#090a0b 55%,#14140e)}.hero:after{content:"CF";position:absolute;right:-20px;bottom:-120px;font:900 370px/.8 "Barlow Condensed";color:#ffffff05;pointer-events:none}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.tag{display:inline-flex;align-items:center;gap:9px;color:var(--yellow);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.tag:before{content:"";width:26px;height:2px;background:var(--yellow)}h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}h1{font-size:clamp(58px,7vw,88px);line-height:.9;letter-spacing:-1px;margin:20px 0;color:#fff;font-weight:900}h1 span{color:var(--yellow)}.hero p{font-size:16px;line-height:1.8;color:#b3b7b9;max-width:510px;margin:0 0 27px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:34px}.meta{font-size:12px;color:#aeb2b4}.meta b{display:block;color:#fff;font-size:15px;margin-bottom:3px}.hero-photo-wrap{position:relative}.hero-photo{width:100%;height:420px;object-fit:cover;border-radius:7px;border:1px solid #393b3c;box-shadow:0 25px 70px #0009}.photo-label{position:absolute;left:-18px;bottom:24px;background:#111416;border:1px solid #4c4518;padding:15px 19px;border-left:3px solid var(--yellow)}.photo-label b{display:block;color:#fff;font:800 21px "Barlow Condensed"}.photo-label small{color:#b7b9b9;font-size:11px}
+.strip{background:#101213;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0;gap:20px}.strip-item{display:flex;justify-content:center;align-items:center;gap:12px;color:#aeb2b5;font-size:12px}.strip-icon{width:43px;height:43px;border-radius:50%;border:1px solid #5a4e12;background:#201d0c;color:var(--yellow);display:grid;place-items:center;font-size:20px}.strip b{display:block;color:#fff;font-size:14px}
+section{padding:82px 0}.head{text-align:center;max-width:680px;margin:0 auto 40px}.head .tag{justify-content:center}.head h2{font-size:clamp(39px,5vw,55px);line-height:.96;margin:15px 0;color:#fff}.head h2 span{color:var(--yellow)}.head p{color:var(--muted);font-size:14px;line-height:1.8;margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:linear-gradient(145deg,#1a1d1f,#101213);border:1px solid #2b2f31;padding:27px;border-radius:7px;min-height:220px;transition:.25s}.feature:hover{transform:translateY(-5px);border-color:#8b7b1b}.feature .symbol{font-size:27px;color:var(--yellow)}.feature .num{font:800 13px "Barlow Condensed";color:var(--yellow);letter-spacing:2px;margin-top:15px}.feature h3{font-size:28px;margin:10px 0}.feature p{color:#aeb2b5;font-size:13px;line-height:1.7;margin:0}
+.about{background:#101213}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-img{width:100%;height:410px;object-fit:cover;border:1px solid #34383a;border-radius:7px}.about-copy h2{font-size:clamp(40px,5vw,56px);line-height:.94;margin:16px 0}.about-copy h2 span{color:var(--yellow)}.about-copy p{color:#aeb2b5;font-size:14px;line-height:1.85}.checks{display:grid;gap:13px;margin:23px 0}.checks div{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:#e4e5e3}.tick{color:var(--yellow);font-size:18px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.gallery img{width:100%;height:220px;object-fit:cover;border-radius:6px;border:1px solid #2d3032;transition:.25s}.gallery img:first-child{grid-column:span 2;grid-row:span 2;height:453px}.gallery img:hover{transform:scale(1.015);border-color:var(--yellow)}
+.plans{background:linear-gradient(110deg,#1b1a0c,#111313);border-top:1px solid #413a17;border-bottom:1px solid #413a17}.plans-grid{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px}.plans h2{font-size:clamp(38px,5vw,55px);line-height:.96;margin:14px 0}.plans h2 span{color:var(--yellow)}.plans p{color:#b5b8b5;font-size:14px;line-height:1.8;max-width:670px}.plan-stamp{border:1px solid #78691c;color:var(--yellow);padding:24px 30px;text-align:center;font:900 28px "Barlow Condensed";letter-spacing:2px;border-radius:6px}.plan-stamp small{display:block;font:700 11px "DM Sans";color:#fff;letter-spacing:0;margin-top:6px}
+.contact{background:#101213}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}.contact h2{font-size:clamp(40px,5vw,58px);line-height:.94;margin:16px 0}.contact h2 span{color:var(--yellow)}.contact p{color:#aeb2b5;font-size:14px;line-height:1.8}.contact-card{background:#1a1d1f;border:1px solid #303537;border-radius:8px;padding:27px;display:grid;gap:20px}.detail{display:flex;gap:13px;align-items:flex-start}.ico{width:42px;height:42px;flex-shrink:0;display:grid;place-items:center;background:#2a2714;color:var(--yellow);border-radius:5px;font-size:19px}.detail b{display:block;color:#fff;font-size:14px;margin-bottom:5px}.detail span{color:#aeb2b5;font-size:13px;line-height:1.6}.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}
+footer{background:#050606;border-top:1px solid #25282a;padding:24px 0;color:#8d9498;font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:18px}.foot strong{font:900 21px "Barlow Condensed";color:#fff;letter-spacing:1px}.foot strong span{color:var(--yellow)}.float-ig{position:fixed;right:22px;bottom:22px;z-index:10;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);font-size:25px;color:#fff;box-shadow:0 8px 26px #0009}
+@media(max-width:850px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#101213;padding:22px;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:34px}.hero{padding:60px 0}.hero-photo{height:350px}.strip .wrap{grid-template-columns:1fr}.strip-item{justify-content:flex-start}.features{grid-template-columns:1fr}.plans-grid{grid-template-columns:1fr}.plan-stamp{justify-self:start}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img:first-child{height:300px}.gallery img{height:220px}}
+@media(max-width:520px){.wrap{width:calc(100% - 32px)}.top .wrap{justify-content:center}.top .wrap span:last-child{display:none}.brand{font-size:21px}.hero h1{font-size:60px}.hero-photo{height:280px}.actions .btn{width:100%}.hero-meta{gap:15px}.gallery{gap:8px}.gallery img,.gallery img:first-child{height:180px}.gallery img:first-child{grid-column:span 2;grid-row:auto;height:230px}.contact-card{padding:20px}.foot{flex-direction:column;text-align:center}section{padding:65px 0}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>📍 <b>Caverna Fitness</b> · Rua Mário dos Santos Bernardo, 767</span><span>Sua evolução começa aqui! 💛</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><img src="assets/logo-caverna.webp" alt="Logo Caverna Fitness"><span>CAVERNA <em>FITNESS</em></span></a>
+<nav class="links" id="nav"><a href="#inicio">Início</a><a href="#estrutura">Estrutura</a><a href="#sobre">A academia</a><a href="#planos">Planos</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="https://share.google/XCLHaGhNa2dMb93fl" target="_blank" rel="noopener">Conheça a academia ↗</a>
+<button class="menu" aria-label="Abrir menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+<div><span class="tag">Caverna Fitness · Treine com propósito</span>
+<h1>Sua evolução<br>começa <span>aqui.</span></h1>
+<p>Um espaço para superar limites, construir hábitos e buscar sua melhor versão. Conheça a Caverna Fitness e venha fazer parte dessa jornada!</p>
+<div class="actions"><a class="btn" href="https://share.google/XCLHaGhNa2dMb93fl" target="_blank" rel="noopener">Encontre a Caverna ↗</a><a class="btn outline" href="#estrutura">Conheça nossa estrutura</a></div>
+<div class="hero-meta"><div class="meta"><b>FORÇA</b>Treine no seu ritmo</div><div class="meta"><b>CONSTÂNCIA</b>Um dia de cada vez</div><div class="meta"><b>EVOLUÇÃO</b>Supere seus desafios</div></div>
+</div><div class="hero-photo-wrap"><img class="hero-photo" src="assets/academia-principal.webp" alt="Estrutura e equipamentos da Caverna Fitness"><div class="photo-label"><b>MAIS FOCO. MAIS FORÇA.</b><small>Sua jornada começa no próximo treino.</small></div></div>
+</div></section>
+<div class="strip"><div class="wrap">
+<div class="strip-item"><span class="strip-icon">🏋</span><span><b>Estrutura de treino</b>Equipamentos para sua rotina</span></div>
+<div class="strip-item"><span class="strip-icon">⚡</span><span><b>Energia para evoluir</b>Movimento e determinação</span></div>
+<div class="strip-item"><span class="strip-icon">💛</span><span><b>Faça parte</b>Venha conhecer a Caverna</span></div>
+</div></div>
+<section id="estrutura"><div class="wrap">
+<div class="head"><span class="tag">Conheça nosso espaço</span><h2>Seu treino merece uma <span>boa estrutura.</span></h2><p>Confira alguns registros da Caverna Fitness e conheça o ambiente e os equipamentos disponíveis para sua rotina de treino.</p></div>
+<div class="features">
+<article class="feature"><div class="symbol">⚙</div><div class="num">01 / ESTRUTURA</div><h3>Equipamentos</h3><p>Um espaço equipado para apoiar seus treinos e acompanhar sua busca por evolução.</p></article>
+<article class="feature"><div class="symbol">◆</div><div class="num">02 / TREINAMENTO</div><h3>Foco no seu objetivo</h3><p>Construa sua rotina de exercícios com dedicação, consistência e atenção à sua jornada.</p></article>
+<article class="feature"><div class="symbol">✦</div><div class="num">03 / COMUNIDADE</div><h3>Faça parte</h3><p>Venha conhecer a academia, descobrir os planos e dar o primeiro passo para uma rotina mais ativa.</p></article>
+</div>
+</div></section>
+<section class="about" id="sobre"><div class="wrap about-grid">
+<img class="about-img" src="assets/maquinas.webp" alt="Equipamentos de musculação da Caverna Fitness">
+<div class="about-copy"><span class="tag">Sobre a Caverna</span><h2>Mais que treino: uma jornada de <span>evolução.</span></h2>
+<p>A Caverna Fitness é o espaço para você colocar seus objetivos em movimento. Com estrutura de musculação e equipamentos para diferentes exercícios, é hora de transformar intenção em constância.</p>
+<div class="checks"><div><span class="tick">✦</span> Estrutura de musculação</div><div><span class="tick">✦</span> Equipamentos para diferentes exercícios</div><div><span class="tick">✦</span> Planos e horários para consultar</div></div>
+<a class="btn" href="#contato">Venha conhecer ↗</a>
+</div></div></section>
+<section><div class="wrap"><div class="head"><span class="tag">Um pouco da nossa estrutura</span><h2>Olhe de perto. <span>Imagine sua evolução.</span></h2><p>Imagens da academia compartilhadas no material de apresentação da Caverna Fitness.</p></div>
+<div class="gallery"><img src="assets/academia-principal.webp" alt="Vista ampla da academia e dos equipamentos"><img src="assets/academia-equipamentos.webp" alt="Área interna da academia"><img src="assets/fachada.webp" alt="Fachada da academia"><img src="assets/halteres.webp" alt="Halteres e pesos"><img src="assets/musculacao.webp" alt="Equipamento de musculação"><img src="assets/equipamentos.webp" alt="Máquinas de treino"></div>
+</div></section>
+<section class="plans" id="planos"><div class="wrap plans-grid"><div><span class="tag">Encontre seu plano</span><h2>O próximo passo é <span>começar.</span></h2><p>A Caverna Fitness apresenta destaques sobre planos e horários em seu perfil. Entre em contato ou consulte os canais oficiais para conhecer as opções, valores e disponibilidade atualizados.</p><a class="btn" href="https://share.google/XCLHaGhNa2dMb93fl" target="_blank" rel="noopener">Consultar planos ↗</a></div><div class="plan-stamp">CAVERNA FITNESS<small>SUA EVOLUÇÃO COMEÇA AQUI</small></div></div></section>
+<section class="contact" id="contato"><div class="wrap contact-grid">
+<div><span class="tag">Estamos esperando você</span><h2>Vamos dar o primeiro passo <span>juntos?</span></h2><p>Venha conhecer a Caverna Fitness. Consulte os planos, confira os horários e descubra como fazer parte da nossa academia.</p><div class="contact-actions"><a class="btn" href="https://share.google/XCLHaGhNa2dMb93fl" target="_blank" rel="noopener">Ver localização e informações ↗</a><a class="btn outline" href="https://www.instagram.com/cavernafitnessbr/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+<div class="contact-card">
+<div class="detail"><div class="ico">📍</div><div><b>Endereço</b><span>Rua Mário dos Santos Bernardo, 767</span></div></div>
+<div class="detail"><div class="ico">◎</div><div><b>Instagram</b><span>@cavernafitnessbr</span></div></div>
+<div class="detail"><div class="ico">🕒</div><div><b>Horários</b><span>Consulte os horários atualizados no perfil oficial da academia.</span></div></div>
+<div class="detail"><div class="ico">◆</div><div><b>Planos</b><span>Consulte diretamente com a Caverna Fitness as opções e valores disponíveis.</span></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>CAVERNA <span>FITNESS</span></strong><span>© <span id="year"></span> Caverna Fitness. Todos os direitos reservados.</span><span>Sua evolução começa aqui! 💛</span></div></footer>
+<a class="float-ig" href="https://www.instagram.com/cavernafitnessbr/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
+</body></html>
